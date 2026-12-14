@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612141733">
+<link rel="stylesheet" href="styles.css?v=20261214173426">
 </head>
 <body>
 
@@ -119,7 +119,7 @@
         <li><b>2</b><span data-i18n="b.s2">Pay with PayPal now — or cash at the tournament</span></li>
         <li><b>3</b><span data-i18n="b.s3">Compete. I'll be at the edge of the tatami.</span></li>
       </ol>
-      <img class="book-photo" src="img/full/wk05.jpg" alt="Kumite match captured by Stef Karate Studio" loading="lazy">
+      <img class="book-photo" id="bookPoster" src="img/full/yerevan-poster.jpg" alt="Tournament poster">
     </div>
 
     <form class="book-form" id="bookForm" novalidate>
@@ -136,6 +136,7 @@
         <label><span data-i18n="b.country">Country</span><input name="country" placeholder="ITA, NED, GER…" maxlength="20"></label>
       </div>
       <label><span class="req" data-i18n="b.tournament">Tournament</span><select name="tournament" id="fTournament" required></select></label>
+      <div class="tour-preview" id="tourPreview"><img alt=""><div><b></b><span></span></div></div>
       <label><span class="req" data-i18n="b.category">Category</span><input name="category" required data-i18n-ph="b.category.ph" placeholder="e.g. Junior Kata Female, U21 Kumite Male -75 kg"></label>
 
       <fieldset>
@@ -189,8 +190,8 @@
   <button class="lb-next" aria-label="Next">›</button>
 </div>
 
-<script src="config.js?v=202612141733"></script>
-<script src="i18n.js?v=202612141733"></script>
-<script src="app.js?v=202612141733"></script>
+<script src="config.js?v=20261214173426"></script>
+<script src="i18n.js?v=20261214173426"></script>
+<script src="app.js?v=20261214173426"></script>
 </body>
 </html>

@@ -211,8 +211,18 @@
     $("#payPaypal").hidden = !C.paypalMe;
     if (!C.paypalMe) form.querySelector('input[value="Cash at the tournament"]').checked = true;
   }
+  function showPoster(tour) {
+    if (!tour) return;
+    const bp = $("#bookPoster"), tp = $("#tourPreview");
+    if (tour.poster) { bp.src = tour.poster; bp.alt = `${tour.name} poster`; bp.hidden = false; tp.querySelector("img").src = tour.poster; }
+    else { bp.hidden = true; }
+    tp.hidden = !tour.poster;
+    tp.querySelector("b").textContent = `${tour.name}`;
+    tp.querySelector("span").textContent = `${tour.flag || ""} ${tour.city} · ${fmtRange(tour)}`;
+  }
   function renderPick() {
     const tour = C.tournaments.find(x => x.id === $("#fTournament").value) || upcoming()[0];
+    showPoster(tour);
     const checked = form.querySelector('input[name="package"]:checked');
     const keep = checked ? checked.value : "photovideo";
     $("#pkPick").innerHTML = (tour ? tour.packages : []).map(k =>

@@ -420,3 +420,10 @@ body{background:var(--sand);color:var(--ink)}
 /* geen tik-rechthoek op telefoons */
 a,button{-webkit-tap-highlight-color:transparent}
 .lang .lang-btn:focus:not(:focus-visible){outline:none;box-shadow:none}
+/* toernooiposter bij boeken */
+.book-photo{aspect-ratio:auto;object-fit:contain;max-width:360px;height:auto;background:none;transition:opacity .3s}
+.tour-preview{display:none;align-items:center;gap:14px;padding:10px;background:var(--sand);border-radius:12px;margin-top:-6px}
+.tour-preview img{width:64px;height:auto;border-radius:6px;box-shadow:0 4px 12px rgba(60,45,30,.15)}
+.tour-preview b{display:block;font-size:14px;color:var(--ink);line-height:1.3}
+.tour-preview span{font-size:13px;color:var(--soft)}
+@media (max-width:860px){ .tour-preview{display:flex} .tour-preview[hidden]{display:none} }
