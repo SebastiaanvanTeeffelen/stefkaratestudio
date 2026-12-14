@@ -456,3 +456,6 @@ a,button{-webkit-tap-highlight-color:transparent}
 .pk-price{display:flex;align-items:baseline;gap:12px}
 .pk-was{font-family:var(--disp);font-size:26px;color:#c0392b;text-decoration:line-through;text-decoration-thickness:2px;opacity:.9}
 .pk-eb,.feat .pk-eb{color:#c0392b;font-weight:600}
+/* dunne scheidingslijn tussen secties */
+.section + .section{position:relative}
+.section + .section::before{content:"";position:absolute;top:0;left:clamp(18px,4vw,48px);right:clamp(18px,4vw,48px);height:1px;background:#e3dcd0}
