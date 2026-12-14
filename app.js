@@ -154,6 +154,7 @@
   }
 
   function renderStrip() {
+    if (!$("#strip")) return;
     const items = C.past.map(p => `<span>${p.flag} ${esc(p.name)} · ${esc(p.city)} <em>${esc(p.date)}</em></span>`).join("");
     $("#strip").innerHTML = `<b>${t("past")}</b>${items}<b>${t("past")}</b>${items}`;
   }
@@ -193,7 +194,7 @@
     const checked = form.querySelector('input[name="package"]:checked');
     const keep = checked ? checked.value : "photovideo";
     $("#pkPick").innerHTML = (tour ? tour.packages : []).map(k =>
-      `<label class="pk-opt"><input type="radio" name="package" value="${k}" ${k === keep ? "checked" : ""}><span>${C.packages[k].icon} ${t(`pk.${k}.n`)}<b>${eur(priceOf(tour, k))}</b></span></label>`
+      `<label class="pk-opt"><input type="radio" name="package" value="${k}" ${k === keep ? "checked" : ""}><span>${t(`pk.${k}.n`)}<b>${eur(priceOf(tour, k))}</b></span></label>`
     ).join("");
     updateTotal();
   }

@@ -222,3 +222,120 @@ legend{font-size:13px;font-weight:600;margin-bottom:6px}
 @media (max-width:860px){ .hero-meta{bottom:28px} .hero-inner{padding-bottom:120px} }
 .hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.08) 22%,rgba(0,0,0,.42) 48%,rgba(0,0,0,.9) 100%)}
 .hero h1,.hero-sub,.kicker{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+
+/* =====================================================================
+   LICHT BEIGE PALET (v3) — minder zwart/bruin, zachte zandtinten
+   ===================================================================== */
+:root{
+  --sand:#f8f4ed; --sand2:#f0e9dd; --sand3:#e4d8c5; --card:#fffdf9;
+  --ink:#2a2622; --soft:#7a7166; --gold:#c2a57e;
+  --accent:var(--ink); --accent-d:#000; --accent-l:var(--sand3);
+  --paper:var(--sand); --paper2:var(--sand2); --muted:var(--soft);
+}
+body{background:var(--sand);color:var(--ink)}
+
+/* nav: licht bij scrollen, zwart logo */
+.nav.solid{background:rgba(248,244,237,.94);color:var(--ink);box-shadow:0 1px 0 var(--sand3)}
+.nav.solid .logo-w{display:none}.nav.solid .logo-b{display:block}
+.btn-sm{background:var(--sand);color:var(--ink)}
+.nav.solid .btn-sm{background:var(--ink);color:var(--sand)}
+.nav.solid .lang{border-color:var(--sand3)}
+.nav.solid .lang button{color:var(--ink)}
+.nav.solid .lang button.on{background:var(--ink);color:var(--sand)}
+
+/* hero */
+.kanji{color:var(--sand);opacity:.45}
+.btn.red{background:var(--sand);color:var(--ink)}.btn.red:hover{background:#fff}
+.hero-meta{opacity:.75}
+
+/* aftellen: lichte kaart die over de foto valt */
+.board-wrap{background:var(--sand)}
+.board{background:var(--card);border:1px solid var(--sand3);color:var(--ink);box-shadow:0 24px 60px rgba(60,45,30,.16)}
+.board-name{opacity:1;color:var(--soft)}
+.clock b{color:var(--ink)}
+.clock i{color:var(--gold);opacity:1}
+.clock small{opacity:1;color:var(--soft)}
+
+/* sectiekoppen zonder nummer */
+.sec-head{display:block}
+.sec-head p{margin-top:14px}
+.section.alt{background:var(--sand2)}
+
+/* galerij */
+.filters button{border-color:var(--sand3);color:var(--ink);background:var(--card)}
+.filters button.on{background:var(--ink);border-color:var(--ink);color:var(--sand)}
+.tile{background:var(--sand2)}
+.tile::after{background:var(--gold)}
+.more button{border-color:var(--ink);color:var(--ink)}
+.more button:hover{background:var(--ink);color:var(--sand)}
+
+/* toernooien: witte kaart, poster netjes met marge */
+.t-card{background:var(--card);border:1px solid var(--sand3);grid-template-columns:auto 1fr;align-items:center;gap:clamp(20px,3vw,44px);padding:clamp(14px,2vw,22px);color:var(--ink)}
+.t-poster{width:clamp(220px,26vw,300px);height:auto;aspect-ratio:auto;min-height:0;object-fit:contain;border-radius:10px;box-shadow:0 10px 30px rgba(60,45,30,.12)}
+.t-body{padding:0 clamp(4px,2vw,24px) 0 0}
+.t-date{color:var(--gold);font-size:20px}
+.t-place{opacity:1;color:var(--soft)}
+.t-meta{color:var(--soft);border-block:1px solid var(--sand3);padding:12px 0;width:100%;margin:10px 0 18px}
+.t-meta b{color:var(--ink)}
+.t-card .btn.red{background:var(--ink);color:var(--sand)}
+.t-card .btn.red:hover{background:#000}
+
+/* pakketten */
+.pk{background:var(--card);border:1px solid var(--sand3);border-radius:18px;padding:28px}
+.pk:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 18px 40px rgba(60,45,30,.10)}
+.pk.feat{background:var(--sand2);color:var(--ink);border:1.5px solid var(--gold)}
+.pk-badge{background:var(--ink);color:var(--sand)}
+.pk-icon{font-size:22px;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--sand2)}
+.pk.feat .pk-icon{background:var(--card)}
+.pk-price,.feat .pk-price{color:var(--ink)}
+.pk-eb,.feat .pk-eb{color:#9a7b55}
+.pk p,.feat p{color:var(--soft)}
+.pk-inc,.feat .pk-inc{border-top:1px solid var(--sand3);color:var(--ink)}
+.terms{background:var(--card);border:1px solid var(--sand3)}
+.terms ul{color:var(--soft)}
+
+/* boeken: licht, formulier als rustige witte kaart */
+.book{background:var(--sand2);color:var(--ink)}
+.book-intro p{color:var(--soft)}
+.steps b{background:var(--card);border:1px solid var(--sand3);color:var(--ink)}
+.steps li:nth-child(1) b{background:var(--ink);border-color:var(--ink);color:var(--sand)}
+.book-form,.done{background:var(--card);border:1px solid var(--sand3);border-radius:22px;box-shadow:0 24px 60px rgba(60,45,30,.08);gap:18px}
+.book-form label,legend{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--soft)}
+.book-form input:not([type=radio]):not([type=checkbox]),.book-form select,.book-form textarea{background:var(--sand);border:1px solid transparent;border-radius:12px;padding:13px 15px;transition:border-color .2s,background .2s}
+.book-form input:focus,.book-form select:focus,.book-form textarea:focus{background:#fff;border-color:var(--gold)}
+.req::after{color:var(--gold)}
+.pk-opt span,.pay span{background:var(--sand);border:1px solid transparent;border-radius:12px;color:var(--ink)}
+.pk-opt span:hover,.pay span:hover{border-color:var(--sand3)}
+.pk-opt input:checked+span,.pay input:checked+span{background:#fff;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);color:var(--ink)}
+.pay small{color:var(--soft)}
+.check{color:var(--ink)!important;letter-spacing:0!important;font-size:14px!important}
+.total{border-top:1px solid var(--sand3);color:var(--soft)}
+.total b{color:var(--ink)}
+.book-form .btn.red{background:var(--ink);color:var(--sand);padding:17px}
+.book-form .btn.red:hover{background:#000}
+.done-mark{color:var(--gold)}
+.ref{color:var(--soft)}
+
+/* footer: licht */
+.foot{background:var(--sand3);color:var(--ink)}
+.foot-big{-webkit-text-stroke:1.5px #cdbea6}
+.foot-row{color:var(--soft)}
+.foot-row a:hover{color:var(--ink)}
+.lb button:hover{background:var(--gold)}
+
+@media (max-width:860px){
+  .t-card{grid-template-columns:1fr;justify-items:center;text-align:left}
+  .t-poster{width:100%;max-width:420px;max-height:none}
+  .t-body{padding:4px 6px 8px;width:100%}
+}
+.pk-pick{grid-template-columns:1fr 1fr}
+.pk-opt span{align-items:center;padding:14px 16px;font-size:15px}
+.pk-opt b{font-weight:600}
+.book-photo{margin-top:36px;width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:20px;box-shadow:0 24px 60px rgba(60,45,30,.14)}
+@media (max-width:860px){ .book-photo{display:none} }
+@media (max-width:560px){ .pk-pick{grid-template-columns:1fr} }
+.pay span{padding:14px 16px;font-size:15px;letter-spacing:0;color:var(--ink)}
+.pay b{font-weight:600}
+.pay small{font-size:12.5px;font-weight:400;letter-spacing:0}
+.pk-opt span{letter-spacing:0;font-weight:500}
+@media (max-width:560px){ .foot-row{flex-direction:column;gap:6px;align-items:flex-start} .foot-row a{padding:6px 0} }
