@@ -54,11 +54,11 @@ window.SKS = {
      ------------------------------------------------------------------- */
   packages: {
     photo:      { price: 70,  icon: "📸", img: "wk14" },
-    video:      { price: 70,  icon: "🎥", img: "wk07" },
+    video:      { price: 70,  icon: "🎥", img: "wk07", video: "img/pk-video.mp4", poster: "img/pk-video-poster.jpg", focus: "50% 45%" },
     photovideo: { price: 85,  icon: "📸🎥", img: "wk12", featured: true },
-    top:        { price: 120, icon: "🥇", img: "nicole1" },
-    coach:      { price: 60,  icon: "🚩", img: "wk15" },
-    final:      { price: 60,  icon: "🏆", img: "katarina" }
+    top:        { price: 120, icon: "🥇", img: "nicole1", focus: "50% 8%" },
+    coach:      { price: 60,  icon: "🚩", img: "referee", focus: "50% 25%" },
+    final:      { price: 60,  icon: "🏆", img: "wk10", focus: "50% 20%" }
   },
 
   /* -------------------------------------------------------------------

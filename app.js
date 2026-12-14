@@ -169,7 +169,9 @@
         ? `<div class="pk-eb">${t("pk.early")} ${day(eb.until).toLocaleDateString(locale(), { day: "numeric", month: "short" })}, ${t("pk.then")} ${eur(eb.after)}</div>` : "";
       return `<article class="pk ${p.featured ? "feat" : ""}">
         <div class="pk-ph">
-          <img src="img/thumb/${p.img}.jpg" alt="" loading="lazy">
+          ${p.video
+            ? `<video src="${p.video}" poster="${p.poster || ""}" autoplay muted loop playsinline preload="metadata" style="object-position:${p.focus || "50% 30%"}"></video>`
+            : `<img src="img/thumb/${p.img}.jpg" alt="" loading="lazy" style="object-position:${p.focus || "50% 30%"}">`}
           ${p.featured ? `<span class="pk-badge">${t("pk.popular")}</span>` : ""}
           <h3>${t(`pk.${k}.n`)}</h3>
         </div>
