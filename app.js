@@ -226,7 +226,7 @@
     const checked = form.querySelector('input[name="package"]:checked');
     const keep = checked ? checked.value : "photovideo";
     $("#pkPick").innerHTML = (tour ? tour.packages : []).map(k =>
-      `<label class="pk-opt"><input type="radio" name="package" value="${k}" ${k === keep ? "checked" : ""}><span>${t(`pk.${k}.n`)}<b>${eur(priceOf(tour, k))}</b></span></label>`
+      `<label class="pk-opt"><input type="radio" name="package" value="${k}" ${k === keep ? "checked" : ""}><span><img class="pk-th" src="${C.packages[k].video ? C.packages[k].poster : `img/thumb/${C.packages[k].img}.jpg`}" style="object-position:${C.packages[k].focus || "50% 30%"}" alt=""><i>${t(`pk.${k}.n`)}</i><b>${eur(priceOf(tour, k))}</b></span></label>`
     ).join("");
     updateTotal();
   }
