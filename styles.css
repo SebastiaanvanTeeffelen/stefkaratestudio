@@ -351,3 +351,11 @@ body{background:var(--sand);color:var(--ink)}
 @media (max-width:560px){ .lang button{padding:7px 9px} }
 .hero-cta{margin-top:34px}
 .book-intro .steps{margin-top:26px}
+/* toernooi: poster links uitgelijnd met de koppen, geen inspringende kaart */
+.t-card{background:none;border:0;padding:0;border-radius:0;align-items:center}
+.t-poster{border-radius:12px}
+@media (max-width:860px){
+  .t-card{justify-items:start}
+  .t-poster{max-width:360px}
+  .t-body{padding:6px 0 0}
+}

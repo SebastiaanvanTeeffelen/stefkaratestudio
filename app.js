@@ -87,7 +87,7 @@
 
   /* ---------------- gallery ---------------- */
   const gal = $("#gallery");
-  let shown = [], limit = 18, curFilter = "all";
+  let shown = [], limit = 10, curFilter = "all";
   function renderGallery(filter = curFilter) {
     curFilter = filter;
     shown = C.gallery.filter(g => filter === "all" || g.tag === filter);
@@ -101,7 +101,7 @@
   }
   $$("#filters button").forEach(b => b.addEventListener("click", () => {
     $$("#filters button").forEach(x => x.classList.toggle("on", x === b));
-    limit = 18; renderGallery(b.dataset.f);
+    limit = 10; renderGallery(b.dataset.f);
   }));
   $("#more button").addEventListener("click", () => { limit = 999; renderGallery(); });
 
