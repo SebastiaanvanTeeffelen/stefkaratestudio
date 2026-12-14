@@ -16,7 +16,7 @@ Gewone statische site (HTML/CSS/JS), geen server of database nodig → gratis ho
 ## Live zetten (gratis, GitHub Pages)
 1. Staat al online: repo `SebastiaanvanTeeffelen/stefkaratestudio`, GitHub Pages vanaf branch `main`.
 2. Wijzigingen: bestanden aanpassen, committen en pushen; binnen een minuut live.
-3. Pas als de DNS hieronder staat: repo → Settings → Pages → Custom domain `stefkaratestudio.com` invullen, daarna *Enforce HTTPS* aanvinken.
+3. Gekoppeld aan stefkaratestudio.com (CNAME-bestand + DNS bij TransIP staan goed, 14 dec 2026).
 4. TransIP → Domein → DNS, zet:
 
 | Naam | Type  | Waarde |
