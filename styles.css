@@ -427,3 +427,14 @@ a,button{-webkit-tap-highlight-color:transparent}
 .tour-preview b{display:block;font-size:14px;color:var(--ink);line-height:1.3}
 .tour-preview span{font-size:13px;color:var(--soft)}
 @media (max-width:860px){ .tour-preview{display:flex} .tour-preview[hidden]{display:none} }
+
+/* v5: overal dezelfde achtergrond, formulier in warm beige met witte velden */
+.section.alt,.book{background:var(--sand)}
+.book-form,.done{background:var(--sand2);border:1px solid var(--sand3);box-shadow:none}
+.book-form input:not([type=radio]):not([type=checkbox]),.book-form select,.book-form textarea{background:#fff;border:1px solid var(--sand3)}
+.book-form input:focus,.book-form select:focus,.book-form textarea:focus{border-color:var(--ink)}
+.pk-opt span,.pay span{background:#fff;border:1px solid var(--sand3)}
+.pk-opt input:checked+span,.pay input:checked+span{background:#fff;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.total{border-top-color:var(--sand3)}
+.tour-preview{background:#fff;border:1px solid var(--sand3)}
+.section{padding-block:clamp(56px,7vw,104px)}
