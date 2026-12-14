@@ -417,3 +417,6 @@ body{background:var(--sand);color:var(--ink)}
 .nav.solid .lang,.lang{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 .lang .lang-btn:focus{outline:none}
 .lang .lang-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* geen tik-rechthoek op telefoons */
+a,button{-webkit-tap-highlight-color:transparent}
+.lang .lang-btn:focus:not(:focus-visible){outline:none;box-shadow:none}
