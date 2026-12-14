@@ -349,3 +349,5 @@ body{background:var(--sand);color:var(--ink)}
 .nav.solid .lang button:hover{color:var(--ink)}
 .nav.solid .lang button.on{background:var(--ink);color:var(--sand)}
 @media (max-width:560px){ .lang button{padding:7px 9px} }
+.hero-cta{margin-top:34px}
+.book-intro .steps{margin-top:26px}
