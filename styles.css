@@ -359,3 +359,6 @@ body{background:var(--sand);color:var(--ink)}
   .t-poster{max-width:360px}
   .t-body{padding:6px 0 0}
 }
+.hero-meta .ig{text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px;transition:text-decoration-color .2s}
+.hero-meta .ig:hover{text-decoration-color:#fff}
+@media (max-width:560px){ .hero-meta{flex-wrap:wrap;gap:6px 16px} .hero-meta > *:last-child{display:inline!important} }
