@@ -12,7 +12,7 @@ window.SKS = {
 
   // Web3Forms access key (gratis, betrouwbaarder dan FormSubmit). Leeg = FormSubmit gebruiken.
   // Aanvragen op https://web3forms.com met stefano.frigo@outlook.com; de sleutel komt per mail.
-  web3formsKey: "",
+  web3formsKey: "23b32fc7-32d7-48d9-a88b-044fbcfcbe09",
 
   /* HERO — de grote foto bovenaan.
      mode: "full" (één foto) of "slideshow" (wisselt elke 5 sec., begint met de eerste)
