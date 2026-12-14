@@ -45,10 +45,17 @@
     document.documentElement.lang = lang;
     $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
     $$("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
-    $$(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+    $$(".lang [data-lang]").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+    const curBtn = $(`.lang [data-lang="${lang}"]`); if (curBtn) $(".lang-cur").textContent = curBtn.textContent;
     renderGallery(); renderTournaments(); renderPackages(); renderForm(); renderStrip(); tick();
   }
-  $$(".lang button").forEach(b => b.addEventListener("click", () => {
+  const langBox = $("#lang"), langBtn = $(".lang-btn"), langMenu = $(".lang-menu");
+  const setMenu = open => { langMenu.hidden = !open; langBtn.setAttribute("aria-expanded", open); langBox.classList.toggle("open", open); };
+  langBtn.addEventListener("click", e => { e.stopPropagation(); setMenu(langMenu.hidden); });
+  document.addEventListener("click", e => { if (!langBox.contains(e.target)) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  $$(".lang [data-lang]").forEach(b => b.addEventListener("click", () => {
+    setMenu(false);
     lang = b.dataset.lang; localStorage.setItem("sks-lang", lang); applyLang();
   }));
 

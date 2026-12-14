@@ -29,8 +29,16 @@
     <a href="#packages" data-i18n="nav.packages">Packages</a>
     <a href="#book" class="btn-sm" data-i18n="nav.book">Book</a>
   </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button data-lang="en">EN</button><button data-lang="it">IT</button><button data-lang="nl">NL</button>
+  <div class="lang" id="lang">
+    <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+      <span class="lang-cur">🇬🇧 English</span>
+      <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="lang-menu" role="menu" hidden>
+      <button role="menuitem" data-lang="en">🇬🇧 English</button>
+      <button role="menuitem" data-lang="it">🇮🇹 Italiano</button>
+      <button role="menuitem" data-lang="nl">🇳🇱 Nederlands</button>
+    </div>
   </div>
 </header>
 
