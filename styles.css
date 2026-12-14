@@ -452,3 +452,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 .foot-big{-webkit-text-stroke:1.5px #ddd3c4}
 .fallback{display:grid;gap:10px;justify-items:center;margin-top:-4px}
 .fb-ig{font-size:14px;color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+/* vroegboekprijs: oude prijs in rood */
+.pk-price{display:flex;align-items:baseline;gap:12px}
+.pk-was{font-family:var(--disp);font-size:26px;color:#c0392b;text-decoration:line-through;text-decoration-thickness:2px;opacity:.9}
+.pk-eb,.feat .pk-eb{color:#c0392b;font-weight:600}

@@ -183,7 +183,7 @@
           <h3>${t(`pk.${k}.n`)}</h3>
         </div>
         <div class="pk-body">
-          <div class="pk-price">${eur(price)}</div>${ebLine}
+          <div class="pk-price">${eur(price)}${eb && today() <= day(eb.until) ? `<s class="pk-was">${eur(eb.after)}</s>` : ""}</div>${ebLine}
           <p>${t(`pk.${k}.d`)}</p>
           <div class="pk-inc">✓ ${t(`pk.${k}.i`)}</div>
           <a class="pk-cta" href="#book" data-pk="${k}">${t("nav.book")} →</a>
