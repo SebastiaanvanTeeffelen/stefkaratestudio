@@ -450,10 +450,3 @@ a,button{-webkit-tap-highlight-color:transparent}
 .tour-preview{background:#f7f5f1;border:0}
 .foot{background:var(--sand);color:var(--ink);border-top:1px solid #e6dfd4}
 .foot-big{-webkit-text-stroke:1.5px #ddd3c4}
-
-/* v7: tweede tint = zacht steengrijs */
-:root{--stone:#ecebe7;--stone-line:#dedcd6}
-.section.alt,.book{background:var(--stone)}
-.foot{background:var(--stone);border-top:1px solid var(--stone-line)}
-.foot-big{-webkit-text-stroke:1.5px #d3d0c9}
-.book-form,.done{border-color:var(--stone-line)}
