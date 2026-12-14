@@ -414,3 +414,6 @@ body{background:var(--sand);color:var(--ink)}
 .nav.solid .lang .lang-menu button{color:var(--ink)}
 .nav.solid .lang .lang-menu button.on{background:var(--sand2);color:var(--ink)}
 @media (max-width:560px){ .lang .lang-btn{padding:9px 11px;font-size:13px} }
+.nav.solid .lang,.lang{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.lang .lang-btn:focus{outline:none}
+.lang .lang-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
