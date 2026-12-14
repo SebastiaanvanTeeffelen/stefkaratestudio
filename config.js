@@ -16,7 +16,7 @@ window.SKS = {
 
   // Google Apps Script Web-app URL (eindigt op /exec): zet boekingen in Google Sheets
   // en stuurt de klant een bevestigingsmail. Leeg = uit.
-  sheetsWebhook: "",
+  sheetsWebhook: "https://script.google.com/macros/s/AKfycbyLcYQX9G3EyuVJiZXfPbAptvFFtlhvEtjZKsi2vEwotA66lAYwXw-IHV5GkDtdo-7b6A/exec",
 
   /* HERO — de grote foto bovenaan.
      mode: "full" (één foto) of "slideshow" (wisselt elke 5 sec., begint met de eerste)
