@@ -10,6 +10,10 @@ window.SKS = {
   // PayPal.me-gebruikersnaam (paypal.me/<deze naam>). Leeg = PayPal-knop verborgen.
   paypalMe: "stefkaratestudio",
 
+  // Web3Forms access key (gratis, betrouwbaarder dan FormSubmit). Leeg = FormSubmit gebruiken.
+  // Aanvragen op https://web3forms.com met stefano.frigo@outlook.com; de sleutel komt per mail.
+  web3formsKey: "",
+
   /* HERO — de grote foto bovenaan.
      mode: "full" (één foto) of "slideshow" (wisselt elke 5 sec., begint met de eerste)
      images: bestandsnamen uit img/full (bij "slideshow" meerdere)

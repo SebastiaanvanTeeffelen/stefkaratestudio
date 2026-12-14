@@ -450,3 +450,5 @@ a,button{-webkit-tap-highlight-color:transparent}
 .tour-preview{background:#f7f5f1;border:0}
 .foot{background:var(--sand);color:var(--ink);border-top:1px solid #e6dfd4}
 .foot-big{-webkit-text-stroke:1.5px #ddd3c4}
+.fallback{display:grid;gap:10px;justify-items:center;margin-top:-4px}
+.fb-ig{font-size:14px;color:var(--soft);text-decoration:underline;text-underline-offset:3px}

@@ -264,16 +264,39 @@
     };
 
     const btn = $("#submitBtn"); btn.disabled = true; btn.textContent = t("b.sending"); msg.textContent = "";
+    $("#fallback").hidden = true;
+    const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 15000);
     try {
-      const r = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(C.bookingEmail)}`, {
-        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload)
-      });
-      if (!r.ok) throw new Error(r.status);
+      let ok = false;
+      if (C.web3formsKey) {
+        // Web3Forms (betrouwbaar, gratis): https://web3forms.com
+        const r = await fetch("https://api.web3forms.com/submit", {
+          method: "POST", signal: ctrl.signal, headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ access_key: C.web3formsKey, subject: payload._subject, from_name: "Stef Karate Studio website", replyto: payload.email, ...payload, _subject: undefined, _template: undefined, _captcha: undefined })
+        });
+        const j = await r.json().catch(() => ({}));
+        ok = r.ok && j.success !== false;
+      } else {
+        const r = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(C.bookingEmail)}`, {
+          method: "POST", signal: ctrl.signal, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload)
+        });
+        const j = await r.json().catch(() => ({}));
+        ok = r.ok && String(j.success) !== "false";
+      }
+      if (!ok) throw new Error("not sent");
       showDone(ref, amount, fd.get("payment"));
     } catch (err) {
-      msg.textContent = t("b.fail"); msg.className = "form-msg err";
-    } finally { btn.disabled = false; btn.textContent = t("b.submit"); }
+      // Niet gelukt of te traag: boeking via e-mail laten versturen, zodat er niets verloren gaat
+      const lines = Object.entries(payload).filter(([k, v]) => !k.startsWith("_") && v).map(([k, v]) => `${k === "email" ? "Email" : k}: ${v}`);
+      const fb = $("#fbMail");
+      fb.href = `mailto:${C.bookingEmail}?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
+      $("#fbIg").href = C.instagram;
+      $("#fallback").hidden = false;
+      msg.textContent = t("b.fail2"); msg.className = "form-msg err";
+      window.__lastBooking = { ref, amount, payment: fd.get("payment") };
+    } finally { clearTimeout(timer); btn.disabled = false; btn.textContent = t("b.submit"); }
   });
+  $("#fbMail").addEventListener("click", () => { const b = window.__lastBooking; if (b) setTimeout(() => showDone(b.ref, b.amount, b.payment), 400); });
 
   function showDone(ref, amount, payment) {
     form.hidden = true; $("#done").hidden = false; $("#ref").textContent = ref;
