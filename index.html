@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stef Karate Studio — Karate photo & video</title>
+<meta name="claude:search" content="Website for a karate sports photographer and videographer. Visitors browse a photo gallery from championships, see the next tournament with a countdown, compare photo and video packages and book a package with PayPal or cash. Dark photo-led design with big condensed headings, a karate portfolio and booking site.">
+<meta name="description" content="Sports photographer and videographer specialised in karate. Book your photo or video package for the next tournament. Based in Rome, available worldwide.">
+<meta property="og:title" content="Stef Karate Studio">
+<meta property="og:description" content="Karate photo & video at international tournaments. Book your package.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" type="image/png" href="img/logo-black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Stef Karate Studio">
+    <img class="logo logo-w" src="img/logo-white.png" alt="Stef Karate Studio">
+    <img class="logo logo-b" src="img/logo-black.png" alt="" aria-hidden="true">
+  </a>
+  <nav class="links">
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#tournaments" data-i18n="nav.tournaments">Tournaments</a>
+    <a href="#packages" data-i18n="nav.packages">Packages</a>
+    <a href="#book" class="btn-sm" data-i18n="nav.book">Book</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><button data-lang="it">IT</button><button data-lang="nl">NL</button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-media" id="heroMedia"></div>
+  <div class="hero-shade"></div>
+  <div class="kanji" aria-hidden="true">空手</div>
+  <div class="hero-inner">
+    <p class="kicker" data-i18n="hero.kicker">Sports photo & video · specialised in karate</p>
+    <h1><span>STEF</span><span class="outline">KARATE</span><span>STUDIO</span></h1>
+    <p class="hero-sub" data-i18n="hero.sub">From the first bow to the final point. Every match, every emotion — captured from the edge of the tatami.</p>
+    <div class="hero-cta">
+      <a href="#book" class="btn red" data-i18n="hero.cta">Book your package</a>
+      <a href="#work" class="btn ghost" data-i18n="hero.cta2">See the work</a>
+    </div>
+  </div>
+  <div class="hero-meta">
+    <span>📍 <span data-i18n="hero.based">Based in Rome — available worldwide</span></span>
+    <span>@stefkaratestudio</span>
+  </div>
+</section>
+
+<!-- ============ NEXT TOURNAMENT COUNTDOWN ============ -->
+<section class="board-wrap" aria-label="Next tournament">
+  <a class="board" id="board" href="#tournaments">
+    <div class="board-name"><span data-i18n="board.next">Next tatami</span> · <span id="boardName">—</span></div>
+    <div class="clock" id="clock">
+      <div><b id="cd-d">00</b><small data-i18n="board.days">days</small></div><i>:</i>
+      <div><b id="cd-h">00</b><small data-i18n="board.hours">hrs</small></div><i>:</i>
+      <div><b id="cd-m">00</b><small data-i18n="board.min">min</small></div><i>:</i>
+      <div><b id="cd-s">00</b><small data-i18n="board.sec">sec</small></div>
+    </div>
+  </a>
+</section>
+
+<!-- ============ WORK / GALLERY ============ -->
+<section class="section" id="work">
+  <div class="sec-head">
+    <span class="sec-no">01</span>
+    <h2 data-i18n="work.title">On the tatami</h2>
+    <p data-i18n="work.sub">A selection from recent championships. Tap a photo to see it big.</p>
+  </div>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all" data-i18n="f.all">All</button>
+    <button data-f="worlds" data-i18n="f.worlds">World Champs '26</button>
+    <button data-f="venice" data-i18n="f.venice">Youth League Venice</button>
+    <button data-f="portrait" data-i18n="f.portrait">Personal shoots</button>
+  </div>
+  <div class="masonry" id="gallery"></div>
+  <div class="more" id="more"><button type="button">More</button></div>
+</section>
+
+<!-- ============ PAST STRIP ============ -->
+<div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
+
+<!-- ============ TOURNAMENTS ============ -->
+<section class="section dark" id="tournaments">
+  <div class="sec-head">
+    <span class="sec-no">02</span>
+    <h2 data-i18n="t.title">Upcoming tournaments</h2>
+    <p data-i18n="t.sub">Where you can find me next. Spots per tournament are limited — book early.</p>
+  </div>
+  <div class="t-list" id="tList"></div>
+</section>
+
+<!-- ============ PACKAGES ============ -->
+<section class="section" id="packages">
+  <div class="sec-head">
+    <span class="sec-no">03</span>
+    <h2 data-i18n="p.title">Packages</h2>
+    <p data-i18n="p.sub">Choose what fits your competition. You can upgrade during the event — if you keep winning, I keep shooting.</p>
+  </div>
+  <div class="pk-grid" id="pkGrid"></div>
+  <p class="swipe-hint" data-i18n="p.swipe">Swipe for more packages →</p>
+  <details class="terms">
+    <summary data-i18n="terms.title">Terms & conditions</summary>
+    <ul>
+      <li data-i18n="terms.1">Depending on how your competition goes, you can change your package at any time during the event.</li>
+      <li data-i18n="terms.2">Unless you ask otherwise, I keep filming for the whole duration of your matches, which may upgrade your package to TOP.</li>
+      <li data-i18n="terms.3">You receive your media as soon as possible after the competition via WeTransfer, Dropbox or Google Drive — high quality, or 4K on request.</li>
+      <li data-i18n="terms.4">All content is reviewed, edited and post-produced.</li>
+    </ul>
+  </details>
+</section>
+
+<!-- ============ BOOK ============ -->
+<section class="section book" id="book">
+  <div class="book-grid">
+    <div class="book-intro">
+      <span class="sec-no">04</span>
+      <h2 data-i18n="b.title">Book your spot</h2>
+      <p data-i18n="b.sub">Fill in the form, pick how you want to pay and you're on my list. You'll get a confirmation by email.</p>
+      <ol class="steps">
+        <li><b>1</b><span data-i18n="b.s1">Choose tournament & package</span></li>
+        <li><b>2</b><span data-i18n="b.s2">Pay with PayPal now — or cash at the tournament</span></li>
+        <li><b>3</b><span data-i18n="b.s3">Compete. I'll be at the edge of the tatami.</span></li>
+      </ol>
+    </div>
+
+    <form class="book-form" id="bookForm" novalidate>
+      <div class="row">
+        <label><span class="req" data-i18n="b.first">First name</span><input name="first_name" required autocomplete="given-name"></label>
+        <label><span class="req" data-i18n="b.last">Last name</span><input name="last_name" required autocomplete="family-name"></label>
+      </div>
+      <div class="row">
+        <label><span class="req" data-i18n="b.email">Email</span><input type="email" name="email" required autocomplete="email"></label>
+        <label><span class="req" data-i18n="b.phone">Phone</span><input type="tel" name="phone" required autocomplete="tel" placeholder="+39 …"></label>
+      </div>
+      <div class="row">
+        <label>Instagram<input name="instagram" placeholder="@"></label>
+        <label><span data-i18n="b.country">Country</span><input name="country" placeholder="ITA, NED, GER…" maxlength="20"></label>
+      </div>
+      <label><span class="req" data-i18n="b.tournament">Tournament</span><select name="tournament" id="fTournament" required></select></label>
+      <label><span class="req" data-i18n="b.category">Category</span><input name="category" required data-i18n-ph="b.category.ph" placeholder="e.g. Junior Kata Female, U21 Kumite Male -75 kg"></label>
+
+      <fieldset>
+        <legend data-i18n="b.package">Package</legend>
+        <div class="pk-pick" id="pkPick"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-i18n="b.pay">Payment</legend>
+        <div class="pay-pick">
+          <label class="pay" id="payPaypal"><input type="radio" name="payment" value="PayPal" checked><span><b>PayPal</b><small data-i18n="b.pp">Pay now — card or PayPal balance</small></span></label>
+          <label class="pay"><input type="radio" name="payment" value="Cash at the tournament"><span><b data-i18n="b.cash">Cash at the tournament</b><small data-i18n="b.cashsub">Pay me in person before your first match</small></span></label>
+        </div>
+      </fieldset>
+
+      <label><span data-i18n="b.notes">Notes or preferences</span><textarea name="notes" rows="3"></textarea></label>
+
+      <label class="check"><input type="checkbox" name="terms" required> <span data-i18n="b.agree">I agree to the terms & conditions</span></label>
+
+      <div class="total"><span data-i18n="b.total">Total</span><b id="total">€ 0</b></div>
+      <button class="btn red full" type="submit" id="submitBtn" data-i18n="b.submit">Book now</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <div class="done-mark">一本</div>
+      <h3 data-i18n="d.title">Ippon! You're booked.</h3>
+      <p id="doneText"></p>
+      <a class="btn paypal" id="ppBtn" target="_blank" rel="noopener" hidden></a>
+      <p class="ref">Ref: <b id="ref"></b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot-big">STEF KARATE STUDIO</div>
+  <div class="foot-row">
+    <span>📍 <span data-i18n="hero.based">Based in Rome — available worldwide</span></span>
+    <a id="igLink" target="_blank" rel="noopener">Instagram ↗</a>
+    <a id="mailLink"></a>
+    <span>© <span id="year"></span></span>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-next" aria-label="Next">›</button>
+</div>
+
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
