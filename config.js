@@ -14,6 +14,10 @@ window.SKS = {
   // Aanvragen op https://web3forms.com met stefano.frigo@outlook.com; de sleutel komt per mail.
   web3formsKey: "23b32fc7-32d7-48d9-a88b-044fbcfcbe09",
 
+  // Google Apps Script Web-app URL (eindigt op /exec): zet boekingen in Google Sheets
+  // en stuurt de klant een bevestigingsmail. Leeg = uit.
+  sheetsWebhook: "",
+
   /* HERO — de grote foto bovenaan.
      mode: "full" (één foto) of "slideshow" (wisselt elke 5 sec., begint met de eerste)
      images: bestandsnamen uit img/full (bij "slideshow" meerdere)

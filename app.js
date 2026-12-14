@@ -260,8 +260,14 @@
       email: fd.get("email"), Phone: fd.get("phone"),
       Instagram: fd.get("instagram"), Country: fd.get("country"), Category: fd.get("category"),
       Package: `${I.en[`pk.${pk}.n`]} (€${amount})`, Payment: fd.get("payment"),
-      Notes: fd.get("notes"), Language: lang
+      Notes: fd.get("notes"), Language: lang,
+      Amount: amount,
+      PayPalLink: C.paypalMe ? `https://www.paypal.com/paypalme/${encodeURIComponent(C.paypalMe)}/${amount}EUR` : ""
     };
+    // Google Sheet + bevestigingsmail aan klant (Apps Script); blokkeert het formulier niet
+    if (C.sheetsWebhook) {
+      try { fetch(C.sheetsWebhook, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) }).catch(() => {}); } catch (e) {}
+    }
 
     const btn = $("#submitBtn"); btn.disabled = true; btn.textContent = t("b.sending"); msg.textContent = "";
     $("#fallback").hidden = true;
