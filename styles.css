@@ -339,3 +339,13 @@ body{background:var(--sand);color:var(--ink)}
 .pay small{font-size:12.5px;font-weight:400;letter-spacing:0}
 .pk-opt span{letter-spacing:0;font-weight:500}
 @media (max-width:560px){ .foot-row{flex-direction:column;gap:6px;align-items:flex-start} .foot-row a{padding:6px 0} }
+/* taalkeuze: duidelijke schakelaar, zelfde formaat */
+.lang{gap:2px;padding:3px;border-radius:99px;border:1px solid rgba(255,255,255,.28);background:rgba(25,22,18,.32);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.lang button{border-radius:99px;padding:5px 10px;font-size:11.5px;font-weight:600;letter-spacing:.08em;color:#fff;opacity:.78;transition:background .2s,color .2s,opacity .2s}
+.lang button:hover{opacity:1}
+.lang button.on{background:var(--sand);color:var(--ink);opacity:1;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.nav.solid .lang{background:var(--sand2);border-color:var(--sand3)}
+.nav.solid .lang button{color:var(--soft);opacity:1}
+.nav.solid .lang button:hover{color:var(--ink)}
+.nav.solid .lang button.on{background:var(--ink);color:var(--sand)}
+@media (max-width:560px){ .lang button{padding:7px 9px} }
