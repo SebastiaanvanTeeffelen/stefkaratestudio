@@ -459,3 +459,5 @@ a,button{-webkit-tap-highlight-color:transparent}
 /* dunne scheidingslijn tussen secties */
 .section + .section{position:relative}
 .section + .section::before{content:"";position:absolute;top:0;left:clamp(18px,4vw,48px);right:clamp(18px,4vw,48px);height:1px;background:#e3dcd0}
+.check a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.minor{font-size:13px;color:var(--soft);margin-top:-8px}
