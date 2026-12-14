@@ -262,6 +262,7 @@
       Package: `${I.en[`pk.${pk}.n`]} (€${amount})`, Payment: fd.get("payment"),
       Notes: fd.get("notes"), Language: lang,
       Amount: amount,
+      Sheet: `${tour.city} ${(tour.start || "").slice(0, 4)}`.trim(),
       PayPalLink: C.paypalMe ? `https://www.paypal.com/paypalme/${encodeURIComponent(C.paypalMe)}/${amount}EUR` : ""
     };
     // Google Sheet + bevestigingsmail aan klant (Apps Script); blokkeert het formulier niet
@@ -278,7 +279,7 @@
         // Web3Forms (betrouwbaar, gratis): https://web3forms.com
         const r = await fetch("https://api.web3forms.com/submit", {
           method: "POST", signal: ctrl.signal, headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ access_key: C.web3formsKey, subject: payload._subject, from_name: "Stef Karate Studio website", replyto: payload.email, ...payload, _subject: undefined, _template: undefined, _captcha: undefined })
+          body: JSON.stringify({ access_key: C.web3formsKey, subject: payload._subject, from_name: "Stef Karate Studio website", replyto: payload.email, ...payload, _subject: undefined, _template: undefined, _captcha: undefined, Sheet: undefined })
         });
         const j = await r.json().catch(() => ({}));
         ok = r.ok && j.success !== false;
