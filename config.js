@@ -14,7 +14,8 @@ window.SKS = {
      mode: "full" (één foto) of "slideshow" (wisselt elke 5 sec., begint met de eerste)
      images: bestandsnamen uit img/full (bij "slideshow" meerdere)
      focus: welk deel van de foto in beeld blijft bij bijsnijden ("50% 30%" = midden, iets boven) */
-  hero: { mode: "slideshow", images: ["wk10", "fabrizio", "fatima", "wk05", "anastasia"], focus: "50% 30%" },
+  hero: { mode: "slideshow", images: ["wk10", "fabrizio", "fatima", "wk05", "anastasia"], focus: "50% 30%",
+          focusPer: { fabrizio: "42% 30%" } },   // eigen uitsnede per foto (lager % = onderwerp schuift naar rechts)
 
   instagram: "https://www.instagram.com/stefkaratestudio/",
   linktree: "https://linktr.ee/stefphotosport",

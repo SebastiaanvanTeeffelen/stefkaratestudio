@@ -77,7 +77,7 @@
     if (h.mode === "slideshow" && h.images.length < 2) h.mode = "full";
     const hero = $(".hero"); hero.dataset.mode = h.mode; document.body.dataset.hero = h.mode;
     $("#heroMedia").innerHTML = h.images.map((f, i) =>
-      `<img class="hero-img${i === 0 ? " on" : ""}" src="img/full/${f}.jpg" style="object-position:${h.focus}" alt="" ${i ? 'loading="lazy"' : ""}>`).join("");
+      `<img class="hero-img${i === 0 ? " on" : ""}" src="img/full/${f}.jpg" style="object-position:${(h.focusPer && h.focusPer[f]) || h.focus}" alt="" ${i ? 'loading="lazy"' : ""}>`).join("");
     if (h.mode === "slideshow") {
       let i = 0; const imgs = $$(".hero-img");
       setInterval(() => { imgs[i].classList.remove("on"); i = (i + 1) % imgs.length; imgs[i].classList.add("on"); }, 5000);
