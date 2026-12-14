@@ -167,17 +167,30 @@
       const price = priceOf(tour, k);
       const ebLine = eb && today() <= day(eb.until)
         ? `<div class="pk-eb">${t("pk.early")} ${day(eb.until).toLocaleDateString(locale(), { day: "numeric", month: "short" })}, ${t("pk.then")} ${eur(eb.after)}</div>` : "";
-      return `<article class="pk reveal ${p.featured ? "feat" : ""}">
-        ${p.featured ? `<span class="pk-badge">${t("pk.popular")}</span>` : ""}
-        <div class="pk-icon">${p.icon}</div>
-        <h3>${t(`pk.${k}.n`)}</h3>
-        <div class="pk-price">${eur(price)}</div>${ebLine}
-        <p>${t(`pk.${k}.d`)}</p>
-        <div class="pk-inc">${t(`pk.${k}.i`)}</div>
+      return `<article class="pk ${p.featured ? "feat" : ""}">
+        <div class="pk-ph">
+          <img src="img/thumb/${p.img}.jpg" alt="" loading="lazy">
+          ${p.featured ? `<span class="pk-badge">${t("pk.popular")}</span>` : ""}
+          <h3>${t(`pk.${k}.n`)}</h3>
+        </div>
+        <div class="pk-body">
+          <div class="pk-price">${eur(price)}</div>${ebLine}
+          <p>${t(`pk.${k}.d`)}</p>
+          <div class="pk-inc">✓ ${t(`pk.${k}.i`)}</div>
+          <a class="pk-cta" href="#book" data-pk="${k}">${t("nav.book")} →</a>
+        </div>
       </article>`;
     }).join("");
-    observe();
+    $$(".pk-cta").forEach(a => a.addEventListener("click", () => {
+      const r = form.querySelector(`input[name="package"][value="${a.dataset.pk}"]`);
+      if (r) { r.checked = true; updateTotal(); }
+    }));
   }
+  const pkGrid = $("#pkGrid");
+  const pkStep = d => { const c = pkGrid.querySelector(".pk"); pkGrid.scrollBy({ left: d * (c ? c.offsetWidth + 16 : 300), behavior: "smooth" }); };
+  $("#pkPrev").addEventListener("click", () => pkStep(-1));
+  $("#pkNext").addEventListener("click", () => pkStep(1));
+  pkGrid.addEventListener("keydown", e => { if (e.key === "ArrowRight") pkStep(1); if (e.key === "ArrowLeft") pkStep(-1); });
 
   /* ---------------- booking form ---------------- */
   const form = $("#bookForm");

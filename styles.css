@@ -362,3 +362,36 @@ body{background:var(--sand);color:var(--ink)}
 .hero-meta .ig{text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px;transition:text-decoration-color .2s}
 .hero-meta .ig:hover{text-decoration-color:#fff}
 @media (max-width:560px){ .hero-meta{flex-wrap:wrap;gap:6px 16px} .hero-meta > *:last-child{display:inline!important} }
+
+/* =====================================================================
+   PAKKETTEN v4 — swipebare fotokaarten
+   ===================================================================== */
+#packages{position:relative;overflow:hidden}
+.pk-nav{display:flex;gap:8px;justify-content:flex-end;max-width:1200px;margin:-78px 0 26px auto}
+.pk-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--sand3);background:var(--card);color:var(--ink);font-size:18px;transition:background .2s,color .2s,border-color .2s}
+.pk-nav button:hover{background:var(--ink);color:var(--sand);border-color:var(--ink)}
+.pk-grid{display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:clamp(18px,4vw,48px);margin-inline:calc(clamp(18px,4vw,48px) * -1);padding:6px clamp(18px,4vw,48px) 26px;max-width:none;background:none;border:0;scrollbar-width:none;outline:none}
+.pk-grid::-webkit-scrollbar{display:none}
+.pk{flex:0 0 clamp(270px,26vw,320px);scroll-snap-align:start;padding:0;overflow:hidden;border-radius:22px;background:var(--card);border:1px solid var(--sand3);gap:0;display:flex;flex-direction:column}
+.pk:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(60,45,30,.14);border-color:var(--sand3)}
+.pk.feat{background:var(--card);border:2px solid var(--ink)}
+.pk-ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--sand2)}
+.pk-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pk:hover .pk-ph img{transform:scale(1.06)}
+.pk-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.65))}
+.pk-ph h3{position:absolute;left:20px;right:20px;bottom:14px;z-index:1;color:#fff;font-size:30px;line-height:.95;margin:0}
+.pk-badge{position:absolute;top:14px;left:14px;right:auto;z-index:1;background:var(--sand);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.pk-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pk-price{font-size:46px;color:var(--ink)}
+.pk p{font-size:14px;color:var(--soft);margin:2px 0 4px}
+.pk-inc{margin-top:auto;border-top:1px solid var(--sand3);padding-top:12px;font-size:14px;font-weight:600;color:var(--ink)}
+.pk-cta{margin-top:12px;display:inline-flex;align-self:flex-start;align-items:center;gap:6px;padding:10px 18px;border-radius:99px;background:var(--sand2);color:var(--ink);font-size:14px;font-weight:600;transition:background .2s,color .2s}
+.pk-cta:hover,.pk.feat .pk-cta{background:var(--ink);color:var(--sand)}
+.pk-icon{display:none}
+.swipe-hint{display:none!important}
+@media (max-width:860px){ .pk-nav{display:none} }
+@media (max-width:560px){
+  .pk{flex-basis:80%}
+  .pk:hover{transform:none}
+  .swipe-hint{display:block!important;margin-top:4px}
+}

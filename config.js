@@ -53,12 +53,12 @@ window.SKS = {
      PAKKETTEN — prijzen in euro
      ------------------------------------------------------------------- */
   packages: {
-    photo:      { price: 70,  icon: "📸" },
-    video:      { price: 70,  icon: "🎥" },
-    photovideo: { price: 85,  icon: "📸🎥", featured: true },
-    top:        { price: 120, icon: "🥇" },
-    coach:      { price: 60,  icon: "🚩" },
-    final:      { price: 60,  icon: "🏆" }
+    photo:      { price: 70,  icon: "📸", img: "wk14" },
+    video:      { price: 70,  icon: "🎥", img: "wk07" },
+    photovideo: { price: 85,  icon: "📸🎥", img: "wk12", featured: true },
+    top:        { price: 120, icon: "🥇", img: "nicole1" },
+    coach:      { price: 60,  icon: "🚩", img: "wk15" },
+    final:      { price: 60,  icon: "🏆", img: "katarina" }
   },
 
   /* -------------------------------------------------------------------
