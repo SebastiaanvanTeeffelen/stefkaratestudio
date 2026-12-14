@@ -36,7 +36,7 @@ window.I18N = {
     "b.err": "Please fill in all required fields and accept the terms.", "b.sending": "Sending…",
     "b.fail2": "The booking service isn't responding right now. Send your booking by email instead — everything is already filled in.", "b.fbmail": "Send your booking by email", "b.fbig": "Or send a DM on Instagram ↗", "b.fail": "Something went wrong. Please try again or send me a DM on Instagram.",
     "b.notready": "Online booking opens soon — for now, send me a DM on Instagram to book.",
-    "d.title": "Ippon! You're booked.",
+    "d.title": "You're booked.",
     "d.pp": "Last step: complete your payment of {amount} with PayPal. Put your reference in the note.",
     "d.cash": "See you on the tatami! Please bring {amount} in cash and find me before your first match.",
     "d.ppbtn": "Pay {amount} with PayPal"
@@ -77,7 +77,7 @@ window.I18N = {
     "b.err": "Compila tutti i campi obbligatori e accetta i termini.", "b.sending": "Invio…",
     "b.fail2": "Il servizio di prenotazione non risponde al momento. Invia la prenotazione via email — è già tutto compilato.", "b.fbmail": "Invia la prenotazione via email", "b.fbig": "Oppure scrivimi in DM su Instagram ↗", "b.fail": "Qualcosa è andato storto. Riprova o scrivimi in DM su Instagram.",
     "b.notready": "La prenotazione online apre presto — per ora scrivimi in DM su Instagram.",
-    "d.title": "Ippon! Sei prenotato.",
+    "d.title": "Prenotazione ricevuta.",
     "d.pp": "Ultimo passo: completa il pagamento di {amount} con PayPal. Inserisci il tuo riferimento nella nota.",
     "d.cash": "Ci vediamo sul tatami! Porta {amount} in contanti e trovami prima del tuo primo match.",
     "d.ppbtn": "Paga {amount} con PayPal"
@@ -118,7 +118,7 @@ window.I18N = {
     "b.err": "Vul alle verplichte velden in en ga akkoord met de voorwaarden.", "b.sending": "Versturen…",
     "b.fail2": "De boekingsdienst reageert nu even niet. Stuur je boeking per e-mail — alles staat er al in.", "b.fbmail": "Stuur je boeking per e-mail", "b.fbig": "Of stuur een DM op Instagram ↗", "b.fail": "Er ging iets mis. Probeer het opnieuw of stuur me een DM op Instagram.",
     "b.notready": "Online boeken opent binnenkort — stuur me voor nu een DM op Instagram.",
-    "d.title": "Ippon! Je bent geboekt.",
+    "d.title": "Je hebt geboekt.",
     "d.pp": "Laatste stap: rond je betaling van {amount} af met PayPal. Zet je referentie in de notitie.",
     "d.cash": "Tot op de tatami! Neem {amount} contant mee en zoek me op vóór je eerste partij.",
     "d.ppbtn": "Betaal {amount} met PayPal"
